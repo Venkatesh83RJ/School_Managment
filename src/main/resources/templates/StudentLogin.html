@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="StudentLogin.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="login-box">
+
+        <!-- Back -->
+
+        <a href="Main.html" class="back">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to portal select
+
+        </a>
+
+        <!-- Badge -->
+
+        <div class="badge">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            Student
+
+        </div>
+
+        <!-- Heading -->
+
+        <h1>Student Sign In</h1>
+
+        <p class="subtitle">
+
+            Enter your student ID and password
+
+        </p>
+
+
+        <!-- Student ID -->
+
+        <label>STUDENT ID</label>
+
+        <div class="input-box">
+
+            <i class="fa-regular fa-id-card"></i>
+
+            <input
+                    type="text"
+                    id="studentId"
+                    value="">
+
+        </div>
+
+        <!-- Password -->
+
+        <div class="password-header">
+
+            <label>PASSWORD</label>
+
+            <a href="StudentLoginForget.html">
+
+                Forgot password?
+
+            </a>
+
+        </div>
+
+        <div class="input-box">
+
+            <i class="fa-solid fa-key"></i>
+
+            <input
+                    type="password"
+                    id="password"
+                    placeholder="••••••••">
+
+            <i class="fa-regular fa-eye eye"
+               id="togglePassword"></i>
+
+        </div>
+
+        <!-- Login Button -->
+
+        <button id="loginBtn">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            Sign in as Student
+
+        </button>
+
+
+        <button id="registerBtn" class="register-btn">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Register as Student
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="StudentLogin.js"></script>
+
+</body>
+
+</html>

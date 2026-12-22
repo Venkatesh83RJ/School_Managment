@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Personal Info</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="StudentAdd.css">
+</head>
+
+<body>
+<main class="registration-shell">
+    <a class="back-link" href="Main.html" aria-label="Back to main page">
+        <span aria-hidden="true">&larr;</span>
+        Back to main page
+    </a>
+
+    <p class="step-label">STEP 1 OF 3</p>
+    <h1>Personal Info</h1>
+
+    <form id="studentForm" class="personal-form">
+        <div class="form-grid">
+            <div class="field">
+                <label for="firstName">FIRST NAME<span>*</span></label>
+                <input id="firstName" name="firstName" type="text" required>
+            </div>
+
+            <div class="field">
+                <label for="lastName">LAST NAME<span>*</span></label>
+                <input id="lastName" name="lastName" type="text" required>
+            </div>
+
+            <div class="field">
+                <label for="dateOfBirth">DATE OF BIRTH<span>*</span></label>
+                <input id="dateOfBirth" name="dateOfBirth" type="date" required>
+            </div>
+
+            <div class="field">
+                <label for="gender">GENDER<span>*</span></label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select...</option>
+                    <option value="MALE">Male</option>
+                    <option value="FEMALE">Female</option>
+                    <option value="OTHER">Other</option>
+                </select>
+            </div>
+
+            <div class="field field-wide">
+                <label for="email">EMAIL ADDRESS<span>*</span></label>
+                <input id="email" name="email" type="email" placeholder="student@example.com" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">PHONE (OPTIONAL)</label>
+                <input id="phone" name="phone" type="tel" placeholder="+1 (555) 000-0000">
+            </div>
+
+            <div class="field">
+                <label for="address">HOME ADDRESS (OPTIONAL)</label>
+                <input id="address" name="address" type="text" placeholder="City, State">
+            </div>
+        </div>
+
+        <button class="continue-btn" type="submit">
+            Continue
+            <span aria-hidden="true">&rsaquo;</span>
+        </button>
+    </form>
+</main>
+
+<script src="StudentAdd.js"></script>
+</body>
+
+</html>

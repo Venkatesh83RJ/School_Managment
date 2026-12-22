@@ -1,0 +1,246 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",sans-serif;
+}
+
+body{
+
+    background:#f4f5f7;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container{
+
+    width:1030px;
+
+    background:#fff;
+
+    border-radius:10px;
+
+    padding:22px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.header h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:34px;
+
+    color:#18244b;
+
+}
+
+.close-btn{
+
+    border:none;
+
+    background:none;
+
+    font-size:22px;
+
+    color:#777;
+
+    cursor:pointer;
+
+}
+
+.close-btn:hover{
+
+    color:red;
+
+}
+
+.row{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-bottom:22px;
+
+}
+
+.input-group{
+
+    flex:1;
+
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:12px;
+
+    color:#5f6788;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+}
+
+input,
+select{
+
+    width:100%;
+
+    height:52px;
+
+    border:1px solid #d8dce5;
+
+    border-radius:6px;
+
+    padding:0 15px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+input:focus,
+select:focus{
+
+    border:1px solid #2b3275;
+
+}
+
+.button-group{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:12px;
+
+    margin-top:25px;
+
+}
+
+.cancel-btn{
+
+    padding:12px 28px;
+
+    background:#fff;
+
+    border:1px solid #d4d4d4;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.cancel-btn:hover{
+
+    background:#f4f4f4;
+
+}
+
+.save-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    background:#232d74;
+
+    color:#fff;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+.save-btn:hover{
+
+    background:#1b235d;
+
+}
+
+.save-btn i{
+
+    margin-right:8px;
+
+}
+
+@media(max-width:900px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+    .row{
+
+        flex-direction:column;
+
+    }
+
+    .button-group{
+
+        justify-content:center;
+
+    }
+
+}
+
+
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    height: 52px;
+    border: 1px solid #d8dce5;
+    border-radius: 6px;
+    padding: 0 45px 0 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+.password-box i {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #666;
+    font-size: 18px;
+}

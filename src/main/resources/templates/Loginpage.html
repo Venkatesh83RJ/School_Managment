@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="Loginpage.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="login-box">
+
+        <a href="Main.html" class="back">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to portal select
+
+        </a>
+        <div class="badge">
+
+            <i class="fa-regular fa-shield"></i>
+
+            Admin / Teacher
+
+        </div>
+
+        <h1>Sign in to Admin</h1>
+
+        <p class="subtitle">
+
+            Enter your school email and password
+
+        </p>
+
+        <!-- Email -->
+
+        <label>EMAIL</label>
+
+        <div class="input-box">
+
+            <i class="fa-regular fa-envelope"></i>
+
+            <input
+                    type="email"
+                    placeholder="k.mitchell@ashford.edu">
+
+        </div>
+
+        <!-- Password -->
+
+        <div class="password-header">
+
+            <label>PASSWORD</label>
+
+            <a href="Forgetpassword.html" id="forgotPasswordLink">
+                Forgot password?
+            </a>
+
+        </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-key"></i>
+
+                <input
+                        type="password"
+                        id="password"
+                        placeholder="••••••••">
+
+                <i class="fa-regular fa-eye" id="togglePassword"></i>
+
+            </div>
+
+        <!-- Button -->
+
+        <button id="loginBtn">
+
+            <i class="fa-regular fa-shield"></i>
+
+            Sign in as Admin
+
+        </button>
+
+        <button id="registerBtn" class="register-btn">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Register as Admin
+
+        </button>
+
+    </div>
+
+</div>
+<script src="Loginpage.js"></script>
+
+</body>
+
+</html>

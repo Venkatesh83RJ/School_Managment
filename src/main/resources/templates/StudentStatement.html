@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Statement & Submit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="StudentAdd.css">
+</head>
+
+<body>
+<main class="registration-shell statement-shell">
+    <a class="back-link" href="Main.html" aria-label="Back to main page">
+        <span aria-hidden="true">&larr;</span>
+        Back to main page
+    </a>
+
+    <p class="step-label">STEP 3 OF 3</p>
+    <h1>Statement &amp; Submit</h1>
+
+    <form id="statementForm" class="personal-form">
+        <section class="summary-card" aria-label="Application summary">
+            <p class="summary-title">APPLICATION SUMMARY</p>
+
+            <div class="summary-row">
+                <span>Name</span>
+                <strong id="summaryName">-</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Email</span>
+                <strong id="summaryEmail">-</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Grade</span>
+                <strong id="summaryGrade">-</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Guardian</span>
+                <strong id="summaryGuardian">-</strong>
+            </div>
+        </section>
+
+        <div class="field">
+            <label for="reason">WHY DO YOU WANT TO JOIN ASHFORD ACADEMY?<span>*</span></label>
+            <textarea id="reason"
+                      name="reason"
+                      class="statement-textarea"
+                      placeholder="Tell us about your goals, interests, and why this school is the right fit for you..."
+                      required></textarea>
+        </div>
+
+        <label class="terms-row" for="termsAccepted">
+            <input id="termsAccepted" name="termsAccepted" type="checkbox" required>
+            <span>
+                I confirm that all information provided is accurate and I agree to the
+                <a href="#">Terms of Service</a> and
+                <a href="#">Privacy Policy</a> of Ashford Academy.
+            </span>
+        </label>
+
+        <div class="form-actions">
+            <button class="secondary-btn" type="button" id="backBtn">Back</button>
+            <button class="continue-btn" type="submit">
+                <span class="submit-icon" aria-hidden="true">&#10003;</span>
+                Submit Application
+            </button>
+        </div>
+    </form>
+</main>
+
+<script src="StudentStatement.js"></script>
+</body>
+
+</html>

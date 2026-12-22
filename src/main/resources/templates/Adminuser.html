@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add New User</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="Adminuser.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h2>Add New User</h2>
+
+        <button class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <!-- Form -->
+
+    <form id="addUserForm">
+
+        <div class="row">
+
+            <!-- Full Name -->
+
+            <div class="input-group">
+
+                <label> NAME</label>
+
+                <input
+                        type="text"
+                        id="firstName"
+                        placeholder="e.g. Dr. Anne Park">
+
+            </div>
+            <div class="input-group">
+
+                <label>LASTNAME</label>
+
+                <input
+                        type="text"
+                        id="lastName"
+                        placeholder="e.g. Dr. Anne Park">
+
+            </div>
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+                <label>EMAIL</label>
+
+                <input
+                        type="email"
+                        id="email"
+                        placeholder="name@ashford.edu">
+
+            </div>
+
+
+
+
+        </div>
+
+        <label>PASSWORD</label>
+
+        <div class="password-box">
+
+            <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter Password">
+
+            <i class="fa-regular fa-eye"
+               id="togglePassword"></i>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>CONFIRM PASSWORD</label>
+
+            <div class="password-box">
+
+                <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password">
+
+                <i class="fa-regular fa-eye"
+                   id="toggleConfirmPassword"></i>
+
+            </div>
+
+
+
+        <div class="row">
+
+            <!-- Role -->
+
+            <div class="input-group">
+
+                <label>ROLE</label>
+
+                <select id="role">
+
+                    <option value="">Select Role</option>
+
+                    <option>Principal</option>
+
+                    <option>VicePrincipal</option>
+
+                    <option>ITAdmin</option>
+
+                    <option>Teacher</option>
+
+                    <option>Counselor</option>
+
+                    <option>Department Head</option>
+
+                </select>
+
+            </div>
+
+            <!-- Status -->
+
+            <div class="input-group">
+
+                <label>STATUS</label>
+
+                <select id="status">
+
+                    <option value="">Select Status</option>
+
+                    <option>Active</option>
+
+                    <option>Inactive</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="button-group">
+
+            <button
+                    type="button"
+                    class="cancel-btn"
+                    onclick="window.location.href='Loginpage.html'">
+
+                Cancel
+
+            </button>
+            <button
+                    type="submit"
+                    class="save-btn">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add User
+
+            </button>
+
+        </div>
+        </div>
+    </form>
+
+</div>
+
+<script src="Adminuser.js"></script>
+
+</body>
+
+</html>
