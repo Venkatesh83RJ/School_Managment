@@ -146,11 +146,12 @@ document.addEventListener("DOMContentLoaded", function () {
             termsAccepted: statementInfo.termsAccepted
         };
 
-        console.log(request);
-
         try {
 
-            const response = await fetch("http://localhost:9090/api/auth/stureg", {
+            const registrationUrl = window.location.origin === "http://localhost:63342"
+                ? "http://localhost:9090/api/auth/stureg"
+                : "/api/auth/stureg";
+            const response = await fetch(registrationUrl, {
 
                 method: "POST",
 
@@ -164,9 +165,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
             });
 
-            const result = await response.json();
+            const result = await response.json().catch(() => null);
 
-            if (response.ok) {
+            if (response.status === 201) {
 
                 alert("Application Submitted Successfully");
 
@@ -178,7 +179,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             } else {
 
-                alert(result.message || "Application Submission Failed");
+                alert(result?.message || `Application submission failed (HTTP ${response.status}).`);
 
             }
 
